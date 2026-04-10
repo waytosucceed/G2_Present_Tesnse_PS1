@@ -1,0 +1,211 @@
+{
+  "heading": "G2_Present tense(MCQs)",
+  "topics": [
+    {
+      "heading": "Present tense",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "Liam eats snacks." },
+      { "text": "Liam was eating snacks." },
+      { "text": "Liam ate snacks." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>We ___ the fresh air.",
+    "options": [
+      { "text": "feel" },
+      { "text": "feels" },
+      { "text": "feeling" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>He ___ a blue hat on the trip.",
+    "options": [
+      { "text": "want" },
+      { "text": "wants" },
+      { "text": "wanting" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "They laugh together." },
+      { "text": "They were laughing." },
+      { "text": "They laughed." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "The sun will shine." },
+      { "text": "The sun is shining." },
+      { "text": "The sun shines." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>The sky ___ very blue today.",
+    "options": [
+      { "text": "am" },
+      { "text": "is" },
+      { "text": "are" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>They ___ at the funny signs.",
+    "options": [
+      { "text": "wave" },
+      { "text": "waves" },
+      { "text": "waving" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "I am drinking juice." },
+      { "text": "I drink juice." },
+      { "text": "I drank juice." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>Liam ___ his seatbelt every time.",
+    "options": [
+      { "text": "wear" },
+      { "text": "wears" },
+      { "text": "wearing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "The birds fly." },
+      { "text": "The birds flew." },
+      { "text": "The birds are flying." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>The engine ___ a quiet humming noise.",
+    "options": [
+      { "text": "make" },
+      { "text": "making" },
+      { "text": "makes" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>Flowers ___ by the side of the road.",
+    "options": [
+      { "text": "grow" },
+      { "text": "grows" },
+      { "text": "growing" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "He felt happy." },
+      { "text": "He is feeling happy." },
+      { "text": "He feels happy." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "We enjoy the trip." },
+      { "text": "We enjoyed the trip." },
+      { "text": "We will enjoy the trip." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank with the appropriate verb to make it into the simple present tense.<br>A squirrel ___ up a tall tree.",
+    "options": [
+      { "text": "climb" },
+      { "text": "climbs" },
+      { "text": "climbing" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "Mom was taking a photo." },
+      { "text": "Mom takes a photo." },
+      { "text": "Mom took a photo." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      { "text": "The car stopped." },
+      { "text": "The car is stopping." },
+      { "text": "The car stops." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "What does the proverb “It’s better to be safe than sorry” mean?",
+    "options": [
+      { "text": "Take risks all the time" },
+      { "text": "Be careless" },
+      { "text": "Be careful to avoid problems" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "What does “It’s better to lose the battle and win the war” mean?",
+    "options": [
+      { "text": "Losing everything is good" },
+      { "text": "It is okay to lose a small part if you win in the end" },
+      { "text": "Never try again" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "What does the word “humongous” mean?",
+    "options": [
+      { "text": "Very small" },
+      { "text": "Very big" },
+      { "text": "Very slow" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
